@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo AP">
+  <rect width="64" height="64" rx="14" fill="#1d4ed8"/>
+  <path d="M15 45L23.5 19H29.5L38 45H32.6L30.8 39H22.2L20.4 45H15ZM23.5 34.4H29.5L26.5 24.4L23.5 34.4Z" fill="#ffffff"/>
+  <path d="M40.5 45V19H49.2C54.2 19 57.5 21.8 57.5 26.8C57.5 31.8 54.2 34.6 49.2 34.6H45.8V45H40.5ZM45.8 30.1H48.9C51.2 30.1 52.3 28.9 52.3 26.8C52.3 24.7 51.2 23.5 48.9 23.5H45.8V30.1Z" fill="#bfdbfe"/>
+</svg>

@@ -79,6 +79,121 @@ html {
 
 .profile-head{
     img{
-        max-width: 270px;
+        max-width: 220px;
     }
+}
+
+.head .navcol ul li a {
+    display: flex;
+    align-items: center;
+    color: #444;
+    transition: color 0.2s ease;
+}
+
+.head .navcol ul li a:hover,
+.head .navcol ul li a.active {
+    color: #1d4ed8;
+}
+
+.head .sidebar-social a {
+    color: #555;
+    transition: color 0.2s ease;
+}
+
+.head .sidebar-social a:hover {
+    color: #1d4ed8;
+}
+
+.availability-badge {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #166534;
+    background-color: #dcfce7;
+    padding: 5px 14px;
+    border-radius: 999px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #16a34a;
+    display: inline-block;
+}
+
+.hero-summary {
+    max-width: 640px;
+    color: #555;
+    line-height: 1.75;
+}
+
+.hero-highlights {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-photo {
+    max-height: 420px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.tech-badge {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #334155;
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+
+.role-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #1e40af;
+    background-color: #eff6ff;
+    padding: 3px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.bg-light-card {
+    background-color: #f8fafc;
+}
+
+.exp-points li {
+    list-style-type: disc;
+    margin-bottom: 4px;
+}
+
+.portfolio-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-3px);
+}
+
+.portfolio-thumb {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-radius: 6px;
+    background-color: #f1f5f9;
+}
+
+.portfolio-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.modal-preview-img {
+    max-height: 360px;
+    object-fit: cover;
 }
